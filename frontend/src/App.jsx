@@ -1,7 +1,11 @@
+import LandingLayout from "./component/layouts/LandingLayout"
 
-const App = () => {
+function App() {
   return (
-    <div className="text-red-400">App</div>
+    <div >
+      <LandingLayout />
+
+    </div>
   )
 }
 

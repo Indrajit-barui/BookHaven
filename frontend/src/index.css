@@ -1,1 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap');
+
 @import "tailwindcss";
+
+@theme {
+--font-heading: "Playfair Display", serif;
+--font-body: "Inter", sans-serif;
+
+--color-cream: #F8F5EF;
+--color-espresso: #302820;
+--color-terracotta: #B85C38;
+--color-muted: #81786E;
+}
+
+* {
+  box-sizing: border-box;
+  }
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+margin: 0;
+background-color: var(--color-cream);
+color: var(--color-espresso);
+font-family: var(--font-body);
+}
