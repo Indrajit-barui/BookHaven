@@ -1,5 +1,6 @@
 import { Star, ArrowRight } from "lucide-react";
-
+import { Link } from "react-router-dom";
+import BookShowcase from "./BookShowcase";
 const Hero = () => {
   return (
     <section className="flex flex-col items-center px-5 pt-12 text-center">
@@ -48,17 +49,31 @@ const Hero = () => {
       {/* Buttons */}
       <div className="mt-8 flex flex-wrap items-center justify-center gap-5">
 
-        <button className="flex items-center gap-2 rounded-full bg-terracotta px-8 py-4 font-semibold text-white transition duration-300 hover:-translate-y-1 hover:bg-[#994526]">
-          Start Exploring
-          <ArrowRight size={18} />
-        </button>
+{/* Buttons */}
+<div className="mt-8 flex flex-wrap items-center justify-center gap-5">
 
-        <button className="rounded-full border border-[#A77B62] px-10 py-4 font-semibold text-espresso transition duration-300 hover:bg-[#F0E6DA]">
-          Log In
-        </button>
+  {/* Signup Button */}
+  <Link
+    to="/signup"
+    className="flex items-center gap-2 rounded-full bg-terracotta px-8 py-4 font-semibold text-white transition duration-300 hover:-translate-y-1 hover:bg-[#994526]"
+  >
+    Start Exploring
+    <ArrowRight size={18} />
+  </Link>
+
+  {/* Login Button */}
+  <Link
+    to="/login"
+    className="rounded-full border border-[#B98263] bg-transparent px-10 py-4 font-semibold text-[#713F29] transition-all duration-300 hover:-translate-y-1 hover:border-[#B85C38] hover:bg-[#B85C38] hover:text-white active:scale-95"
+  >
+    Log In
+  </Link>
+
+</div>
 
       </div>
 
+          <BookShowcase />
     </section>
   );
 };

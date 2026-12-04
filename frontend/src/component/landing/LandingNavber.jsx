@@ -1,6 +1,6 @@
 import Logo from "../common/Logo";
 import { Globe, ChevronDown } from "lucide-react";
-
+import { Link } from "react-router-dom";
 const LandingNavbar = () => {
   return (
     <header className="w-full px-6 py-5 md:px-12">
@@ -44,12 +44,21 @@ const LandingNavbar = () => {
 
           {/* Login */}
           <button className="rounded-full border border-[#9D765F] px-5 py-2.5 font-medium text-espresso transition hover:bg-[#F1E7DC]">
+            <Link to="/login"
+           
+            >
             Log In
+            </Link>
           </button>
 
           {/* Get Started */}
           <button className="rounded-full bg-terracotta px-6 py-2.5 font-semibold text-white transition hover:bg-[#994526]">
-            Get Started
+            <Link
+             to="/signup"
+            
+             >
+           Get Started
+            </Link>
           </button>
 
         </div>
